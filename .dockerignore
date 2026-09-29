@@ -1,0 +1,25 @@
+# Dependencies (reinstalled inside the image)
+**/node_modules
+**/.pnpm-store
+
+# Build outputs (rebuilt inside the image)
+**/.next
+**/dist
+**/.turbo
+**/generated
+
+# Env files — never bake secrets into an image layer
+.env
+.env.*
+!**/.env.example
+
+# VCS / editor
+.git
+.gitignore
+.vscode
+.idea
+
+# Misc
+**/*.log
+.DS_Store
+out
