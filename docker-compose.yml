@@ -129,7 +129,7 @@ services:
       - eshop-network
     healthcheck:
       <<: *node-healthcheck
-      test: ["CMD-SHELL", "wget -q -O- http://localhost:8003/health || exit 1"]
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1:8003/health || exit 1"]
 
   product-service:
     build:
@@ -155,7 +155,7 @@ services:
       - eshop-network
     healthcheck:
       <<: *node-healthcheck
-      test: ["CMD-SHELL", "wget -q -O- http://localhost:8004/health || exit 1"]
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1:8004/health || exit 1"]
 
   order-service:
     build:
@@ -180,7 +180,7 @@ services:
       - eshop-network
     healthcheck:
       <<: *node-healthcheck
-      test: ["CMD-SHELL", "wget -q -O- http://localhost:8001/health || exit 1"]
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1:8001/health || exit 1"]
 
   payment-service:
     build:
@@ -206,7 +206,7 @@ services:
       - eshop-network
     healthcheck:
       <<: *node-healthcheck
-      test: ["CMD-SHELL", "wget -q -O- http://localhost:8002/health || exit 1"]
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1:8002/health || exit 1"]
 
   email-service:
     build:
